@@ -1,0 +1,63 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# Virtual Environment
+
+env/
+venv/
+.venv/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# Power BI Temporary Files
+
+*.pbix.autosave
+*.tmp
+
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+desktop.ini
+
+# Environment Variables
+
+.env
+
+# Python Cache
+
+.pytest_cache/
+
+# Logs
+
+*.log
+
+# Temporary Files
+
+temp/
+tmp/
+
+# Output Files (Optional)
+
+outputs/*.xlsx
+outputs/*.csv
+
+# MySQL
+
+*.sql~
